@@ -20,6 +20,6 @@ Expected: no line starting with `CONTRE`; 21 graphs without odd spanning tree, a
 
 ## Caveats
 
-Found and written with AI assistance; checked by a separate AI review, not by a human referee. Novelty is presumed only: arXiv, GitHub code search and the web were searched on 30 December 2026.
+Found and written with AI assistance; checked by a separate AI review, not by a human referee. That review found no serious error; the passages it asked to clarify (mainly Claim 7 and Proposition 3) were rewritten afterwards, and the rewritten text has not yet been reviewed again. Novelty is presumed only: arXiv, GitHub code search and the web were searched on 30 December 2026.
 
 Cyrus White (whiteshade15)
