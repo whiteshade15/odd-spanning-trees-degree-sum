@@ -14,12 +14,12 @@ Not covered: 12 ≤ n < n₀. The proof gives no explicit n₀, so Problem 6.1 i
 
     python3 example.py                      # Proposition 3, m = 2 and 4
     g++ -O2 -o search search.cpp
-    nauty-geng -cq 10 14:45 | ./search 3    # n = 10, degree sum >= n-3; about 6 minutes on one core
+    nauty-geng -cq 10 14:45 | ./search 3    # n = 10, degree sum >= n-3; a few minutes at most on one core
 
 Expected: no line starting with `CONTRE`; 21 graphs without odd spanning tree, all 21 exceptional. (`nauty-geng -cq 10 9:13 | ./search 3` finds no graph satisfying the hypothesis.)
 
 ## Caveats
 
-Found and written with AI assistance; checked by a separate AI review, not by a human referee. That review found no serious error; the passages it asked to clarify (mainly Claim 7 and Proposition 3) were rewritten afterwards, and the rewritten text has not yet been reviewed again. Novelty is presumed only: arXiv, GitHub code search and the web were searched on 30 December 2026.
+Found and written with AI assistance; checked by two separate AI reviews, not by a human referee. The first found no serious error and asked for some passages (mainly Claim 7 and Proposition 3) to be rewritten. The second checked the rewritten text, found no error in the proof, and supplied clearer wording for Claim 7, the remark after Proposition 3, and a fix to `search.cpp`, whose earlier version did not test the parity of the parts of a bipartite graph (the n = 10 result is unchanged after rerunning). That new wording was in turn rechecked only by the AI session that wrote the first version. Novelty is presumed only: arXiv, GitHub code search and the web were searched on 30 December 2026.
 
 Cyrus White (whiteshade15)

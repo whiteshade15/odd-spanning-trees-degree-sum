@@ -21,5 +21,6 @@ int main(int c,char**a){int slack=atoi(a[1]);string s;long g=0,no=0,ex=0;while(c
  // exceptions
  int col[16];memset(col,-1,sizeof col);bool bip=1;col[0]=0;vector<int>q{0};for(size_t h=0;h<q.size();h++)for(int j=0;j<n;j++)if(adj[q[h]]>>j&1){if(col[j]<0){col[j]=!col[q[h]];q.push_back(j);}else if(col[j]==col[q[h]])bip=0;}
  bool br=0;for(int i=0;i<n;i++)for(int j=0;j<i;j++)if(adj[i]>>j&1){unsigned R=1<<i,O_=0;adj[i]^=1<<j;adj[j]^=1<<i;while(O_!=R){O_=R;for(int x=0;x<n;x++)if(R>>x&1)R|=adj[x];}adj[i]^=1<<j;adj[j]^=1<<i;if(!(R>>j&1)&&__builtin_popcount(R)%2==0)br=1;}
- if(bip||br)ex++;else cout<<"CONTRE "<<s<<endl;}
+ int c0=0;for(int i=0;i<n;i++)c0+=(col[i]==0);
+ if((bip&&c0%2==0)||br)ex++;else cout<<"CONTRE "<<s<<endl;}
  printf("graphes %ld sans OST %ld dont exceptions prevues %ld\n",g,no,ex);}
